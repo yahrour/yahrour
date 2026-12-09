@@ -8,8 +8,6 @@ Backend developer focused on reliable services and systems that behave correctly
 
 ## Featured: PostgreSQL backup & restore service
 
-[![CI](https://github.com/yahrour/postgres-backup-restore/actions/workflows/ci.yml/badge.svg)](https://github.com/yahrour/postgres-backup-restore/actions)
-
 A backup service that makes restores **safe**, which is the part most backup setups get wrong. Restores are atomic per database, with rollback copies kept until you're satisfied.
 
 - **Every backup is test-restored before it's kept.** If it doesn't restore, it isn't a backup.
