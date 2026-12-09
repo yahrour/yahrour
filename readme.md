@@ -2,7 +2,7 @@
 
 Backend developer focused on reliable services and systems that behave correctly when things fail. Software Engineering student at [1337](https://1337.ma) (42 Network). I care about the parts that are easy to get wrong: concurrency, correctness, and failure modes.
 
-**Currently looking for:** backend / full-stack internships or junior roles. [Resume](LINK) · [Email](mailto:youssefahrour.contact@gmail.com)
+**Currently looking for:** backend / full-stack internships or junior roles.
 
 ---
 
