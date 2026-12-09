@@ -4,6 +4,8 @@ Backend developer focused on reliable services and systems that behave correctly
 
 **Currently looking for:** backend / full-stack internships or junior roles. [Résumé](LINK) · [Email](mailto:youssefahrour.contact@gmail.com)
 
+---
+
 ## Featured: PostgreSQL backup & restore service
 
 [![CI](https://github.com/yahrour/postgres-backup-restore/actions/workflows/ci.yml/badge.svg)](https://github.com/yahrour/postgres-backup-restore/actions)
@@ -15,12 +17,16 @@ A backup service that makes restores **safe**, which is the part most backup set
 - Optional age encryption and AWS S3 replication.
 - Proven by an end-to-end test suite running in CI.
 
-**Stack:** Bash · PostgreSQL · Docker · AWS S3 · GitHub Actions
+**Stack:** Bash · PostgreSQL · Docker · AWS S3 · GitHub Actions  
 **Repo:** [yahrour/postgres-backup-restore](https://github.com/yahrour/postgres-backup-restore)
+
+---
 
 ## Open source
 
 **Fixed an OAuth password-reset bug in a 100+ star project** ([merged PR](https://github.com/nizzyabi/platform/pull/31)). OAuth users were being routed into the wrong password-reset flow. I traced the split in the auth path and patched it without breaking existing flows.
+
+---
 
 ## Other projects
 
@@ -30,18 +36,16 @@ A backup service that makes restores **safe**, which is the part most backup set
 
 **[ReceiptFlow](https://github.com/yahrour/receipt-flow)**: AI-powered receipt organizer using Google Gemini 2.5 Flash to extract merchant, date, and amount from photos, with cursor-based pagination and a ~98% tested service layer.
 
+---
+
 ## Skills
 
-**Languages:** TypeScript · Go · SQL · C · Bash
-
-**Backend:** Node.js · Express.js · NestJS · Gin · REST APIs · Authentication · Background jobs
-
-**Frontend:** React · Next.js · Tailwind CSS · TanStack Query
-
-**Databases:** PostgreSQL · Prisma
-
+**Languages:** Go · TypeScript · C/C++ · SQL · Bash  
+**Frontend:** React · Next.js · Tailwind CSS · TanStack Query  
+**Backend:** Node.js · NestJS · Express · Gin · REST APIs · Authentication · Background jobs  
+**Databases:** PostgreSQL · Prisma · SQLite · GORM  
 **Infrastructure:** Docker · Linux · AWS S3 · GitHub Actions
 
-## Contact
+---
 
-[Portfolio](https://yahrour.github.io/) · [Résumé](LINK) · [Email](mailto:youssefahrour.contact@gmail.com) · [LinkedIn](https://www.linkedin.com/in/youssef-ahrour)
+[Portfolio](https://yahrour.github.io/) · [Email](mailto:youssefahrour.contact@gmail.com) · [Linkedin](https://www.linkedin.com/in/youssef-ahrour)
